@@ -9,5 +9,5 @@
 
 ## Submission status (2026-12-08)
 - Fork: HanGlen/open-math-agents, branch `n5-tight-v2` (based on upstream main 0474fb2), proof = final_A.lean.
-- Opening the PR fails with GitHub 502/500 (cross-fork compare times out); retrying.
+- PR opened: https://github.com/lefttosolve2/open-math-agents/pull/228265 (first attempts got GitHub 502/500).
 - PR title must be the problem id; body in prbody.md.
