@@ -6,3 +6,8 @@
 - Fixed so far: CliqueFree via is3Clique_iff (Mathlib's CliqueFree.comap needs an injective copy);
   `rw [show 25 = ...]` also rewrote `Fin 25`, replaced by `refine (le_of_eq ...).trans ?_`.
 - Not yet checked: the two bullets after `card_le_card_of_forall_subsingleton`.
+
+## Submission status (2026-12-08)
+- Fork: HanGlen/open-math-agents, branch `n5-tight-v2` (based on upstream main 0474fb2), proof = final_A.lean.
+- Opening the PR fails with GitHub 502/500 (cross-fork compare times out); retrying.
+- PR title must be the problem id; body in prbody.md.
