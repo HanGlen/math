@@ -11,3 +11,5 @@
 - Fork: HanGlen/open-math-agents, branch `n5-tight-v2` (based on upstream main 0474fb2), proof = final_A.lean.
 - PR opened: https://github.com/lefttosolve2/open-math-agents/pull/228265 (first attempts got GitHub 502/500).
 - PR title must be the problem id; body in prbody.md.
+
+## 2026-12-08: CI verdict ACCEPTED (kernel accepted; axioms propext, Classical.choice, Quot.sound). 949 chars vs 1278 on main. PR lefttosolve2/open-math-agents 228265.
